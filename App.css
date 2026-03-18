@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff5f7; 
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.header {
+  background-color: #c71585; 
+  color: white; 
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+.header nav span {
+  margin-left: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.header nav span:hover {
+  color: #ffc0cb; 
+}
+.main-content {
+  padding: 50px 20px;
+  text-align: center;
+  flex: 1;
+  margin-bottom: 60px; 
+}
+.main-content h2 {
+  color: #c71585;
+  margin-bottom: 30px;
+}
+.add-product-form {
+  background: white;
+  max-width: 500px;
+  margin: 0 auto 40px auto;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid #fce4ec;
+  box-shadow: 0 4px 10px rgba(199, 21, 133, 0.05);
+}
+.add-product-form input {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #ffc0cb;
+  border-radius: 10px;
+  outline: none;
+}
+.search-container {
+  margin-bottom: 30px;
+}
+.search-input {
+  padding: 12px;
+  width: 300px;
+  border-radius: 25px;
+  border: 2px solid #c71585;
+  outline: none;
+}
+.product-list {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.product-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  width: 240px;
+  box-shadow: 0 8px 15px rgba(199, 21, 133, 0.1); 
+  border: 1px solid #fce4ec;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.product-card h3 {
+  color: #333;
+  font-size: 1.3rem;
+  margin-top: 0;
+}
+.product-card p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #c71585;
+}
+button {
+  background-color: #c71585;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+}
+button:hover {
+  background-color: #9c1169; 
+  transform: translateY(-2px);
+}
+.delete-btn {
+  background-color: #ff4d4d;
+  margin-top: 15px;
+  padding: 8px 15px;
+  font-size: 0.9rem;
+}
+.delete-btn:hover {
+  background-color: #cc0000;
+}
+.contact-section {
+  background-color: #fff5f8;
+  padding: 50px 20px;
+  border-top: 1px solid #fce4ec;
+}
+.footer {
+  background-color: #c71585;
+  color: white;
+  text-align: center;
+  padding: 1.2rem;
+  width: 100%;
+  font-size: 0.9rem;
+  margin-top: auto; 
+}
